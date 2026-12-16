@@ -187,34 +187,12 @@
 <body>
 <header class="topbar" id="inicio"><div class="nav-inner">
   <a class="brand" href="index.html" aria-label="SENSI $TEX, inicio"><span class="brand-emblem" role="img" aria-label="Logo SENSI $TEX, guerrero con corona"></span><span class="brand-name">SENSI <em>$TEX</em></span></a>
-  <nav class="nav-links" aria-label="Menú principal"><a href="index.html">INICIO</a><a href="#menu">MENÚ</a><a href="#comunidad">COMUNIDAD</a></nav>
+  <nav class="nav-links" aria-label="Menú principal"><a href="index.html">INICIO</a><a href="#comunidad">COMUNIDAD</a></nav>
 </div></header>
 <main>
-  <section class="hero"><span class="eyebrow">CALIBRACIÓN PROFESIONAL 2026</span><h1>OPTIMIZA TU DISPOSITIVO PARA EL <span>MÁXIMO NIVEL</span></h1><p>Genera configuraciones SENSI $TEX para tu dispositivo. Elige el modo, la intensidad y el modelo para mejorar tu control y ayudarte a conectar más tiros a la cabeza.</p></section>
-  <nav class="hub" aria-label="Secciones">
-    <div class="hub-grid">
-      <button class="hub-card" type="button" data-view="generador">
-        <span class="hub-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/></svg></span>
-        <span><h2>GENERADOR DE <span>SENSIS</span></h2></span>
-        <p>Calibra tu sensibilidad según tu celular, el modo y la intensidad.</p>
-        <span class="hub-go">INGRESAR →</span>
-      </button>
-      <button class="hub-card" type="button" data-view="famosos">
-        <span class="hub-icon"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg></span>
-        <span><h2>SENSIBILIDADES DE <span>FAMOSOS</span></h2></span>
-        <p>Las sensis de youtubers, tiktokers y jugadores conocidos.</p>
-        <span class="hub-go">VER SENSIS →</span>
-      </button>
-      <button class="hub-card gold" type="button" data-view="huds">
-        <span class="hub-icon"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="3"/><circle cx="7.5" cy="12" r="2"/><circle cx="16.5" cy="10.5" r="1.3"/><circle cx="18.5" cy="13.5" r="1.3"/></svg></span>
-        <span><h2>HUDS <span>PROFESIONALES</span></h2></span>
-        <p>Códigos oficiales de HUDs profesionales.</p>
-        <span class="hub-go">VER HUDS →</span>
-      </button>
-    </div>
-  </nav>
+  <section class="hero" id="hero-generador"><span class="eyebrow">CALIBRACIÓN PROFESIONAL 2026</span><h1>OPTIMIZA TU DISPOSITIVO PARA EL <span>MÁXIMO NIVEL</span></h1><p>Genera configuraciones SENSI $TEX para tu dispositivo. Elige el modo, la intensidad y el modelo para mejorar tu control y ayudarte a conectar más tiros a la cabeza.</p></section>
   <div class="view" id="view-generador" hidden>
-  <div class="view-head"><h2>GENERADOR DE <span>SENSIS</span></h2><button class="back" type="button" data-view="menu">← VOLVER AL MENÚ</button></div>
+  <div class="view-head"><h2>GENERADOR DE <span>SENSIS</span></h2><a class="back" href="index.html">← VOLVER AL INICIO</a></div>
   <section class="workspace" aria-label="Generador de sensibilidad">
     <aside class="sidebar left"><h2>💡 GUÍA RÁPIDA</h2><p>Selecciona tu modo (Con o Sin DPI), elige la intensidad adecuada y escribe tu modelo de teléfono para generar una configuración de referencia.</p></aside>
     <div class="generator" id="generador">
@@ -238,12 +216,12 @@
   <section class="tips" id="ventajas"><span class="tips-label">CONSEJOS DE RENDIMIENTO</span><h2>RECOMENDACIONES PARA EL <span>USO COMPETITIVO</span></h2><p>Asegúrate de limpiar la pantalla de tu móvil antes de aplicar cambios. Tras ajustar la sensibilidad, practica en entrenamiento y modifica un parámetro a la vez para evaluar los resultados.</p></section>
   </div>
   <div class="view" id="view-famosos" hidden>
-    <div class="view-head"><h2>SENSIBILIDADES DE <span>FAMOSOS</span></h2><button class="back" type="button" data-view="menu">← VOLVER AL MENÚ</button></div>
+    <div class="view-head"><h2>SENSIBILIDADES DE <span>FAMOSOS</span></h2><a class="back" href="index.html">← VOLVER AL INICIO</a></div>
     <div class="f-tools"><label class="f-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="f-search" type="search" placeholder="BUSCAR FAMOSO…" aria-label="Buscar famoso por nombre" autocomplete="off"></label><span class="f-count" id="f-count"></span></div>
     <div class="gallery" id="gallery-famosos"></div>
   </div>
   <div class="view" id="view-huds" hidden>
-    <div class="view-head"><h2>HUDS <span>PROFESIONALES</span></h2><button class="back" type="button" data-view="menu">← VOLVER AL MENÚ</button></div>
+    <div class="view-head"><h2>HUDS <span>PROFESIONALES</span></h2><a class="back" href="index.html">← VOLVER AL INICIO</a></div>
     <div class="hud-banner"><img src="assets/huds/portada.webp" alt="Jugando Free Fire con un HUD profesional" loading="lazy"><div class="hud-banner-txt"><span class="hud-kicker">CÓDIGOS OFICIALES</span><strong>COPIA EL HUD DE LOS PROS</strong><small>Toca COPIAR y pega el código en la opción para importar HUD dentro de Free Fire.</small></div></div>
     <div class="f-tools"><label class="f-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="h-search" type="search" placeholder="BUSCAR HUD…" aria-label="Buscar HUD por nombre" autocomplete="off"></label><div class="h-filters" role="group" aria-label="Filtrar por dedos"><button type="button" class="h-chip" data-dedos="" aria-pressed="true">TODOS</button><button type="button" class="h-chip" data-dedos="2" aria-pressed="false">2 DEDOS</button><button type="button" class="h-chip" data-dedos="3" aria-pressed="false">3 DEDOS</button><button type="button" class="h-chip" data-dedos="4" aria-pressed="false">4 DEDOS</button></div><span class="f-count" id="h-count"></span></div>
     <div class="hud-list" id="gallery-huds"></div>
@@ -251,7 +229,7 @@
 </main>
 <footer class="footer" id="comunidad"><div class="footer-inner">
   <section><h3>SENSI $TEX</h3><p>Sensibilidades SENSI $TEX diseñadas para mejorar el control, la precisión y ayudarte a conectar más tiros a la cabeza en Free Fire.</p></section>
-  <section><h3>NAVEGACIÓN</h3><a href="index.html">Inicio</a><a href="#generador">Generador de sensis</a><a href="#famosos">Sensis de famosos</a><a href="#huds">HUDs profesionales</a></section>
+  <section><h3>NAVEGACIÓN</h3><a href="index.html">Inicio</a><a href="#comunidad">Comunidad</a></section>
   <section><h3>COMUNIDAD</h3><a href="https://whatsapp.com/channel/0029Va87Jcq2Jl8MK13wnV2p" target="_blank" rel="noopener noreferrer">◉ Canal de WhatsApp</a><a href="https://www.tiktok.com/@stex.z" target="_blank" rel="noopener noreferrer">♪ TikTok @stex.z</a><a href="https://www.youtube.com/@Stex7" target="_blank" rel="noopener noreferrer">▶ YouTube @Stex7</a></section>
   <section><h3>ESTADO DEL SERVICIO</h3><p class="status">● Generador disponible (2026)</p><p>Funciona directamente en el navegador.</p></section>
 </div></footer>
@@ -420,24 +398,16 @@ lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)closeLb();});
 
 /* Menú: muestra una sección a la vez (#generador, #famosos, #huds) */
+/* Cada sección se abre sola según el enlace con el que se entró (#generador, #famosos o #huds).
+   No hay menú interno: para cambiar de sección se vuelve al inicio. */
 const VIEWS=['generador','famosos','huds'];
 function showView(v){
- const name=VIEWS.includes(v)?v:'menu';
+ const name=VIEWS.includes(v)?v:'generador';
  VIEWS.forEach(x=>{$('view-'+x).hidden=x!==name;});
- document.querySelectorAll('.hub-card').forEach(c=>{if(c.dataset.view===name)c.setAttribute('aria-current','page');else c.removeAttribute('aria-current');});
- return name;
+ $('hero-generador').hidden=name!=='generador';
+ document.title='SENSI $TEX | '+({generador:'Generador de sensibilidad',famosos:'Sensibilidades de famosos',huds:'HUDs profesionales'})[name];
+ window.scrollTo(0,0);
 }
-function goTo(v,scroll){
- const name=showView(v);
- if(('#'+name)!==location.hash)history.replaceState(null,'',name==='menu'?location.pathname+location.search:'#'+name);
- if(scroll){const el=name==='menu'?document.querySelector('.hub'):$('view-'+name);el.scrollIntoView({behavior:'smooth',block:'start'});}
-}
-document.addEventListener('click',e=>{
- const b=e.target.closest('[data-view]');
- if(b){e.preventDefault();goTo(b.dataset.view,true);return;}
- const a=e.target.closest('a[href^="#"]');
- if(a){const h=a.getAttribute('href').slice(1);if(h==='menu'||VIEWS.includes(h)){e.preventDefault();goTo(h,true);}}
-});
 window.addEventListener('hashchange',()=>showView(location.hash.slice(1)));
 showView(location.hash.slice(1));
 </script>
